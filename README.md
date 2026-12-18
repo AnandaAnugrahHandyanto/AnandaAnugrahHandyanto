@@ -1,94 +1,43 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:1D4ED8,100:14B8A6&height=185&section=header&text=Ananda%20Anugrah%20Handyanto&fontSize=36&fontColor=F8FAFC&fontAlignY=36&desc=Backend%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20Android%20Kernel%20Enthusiast&descAlignY=57&descSize=15&descColor=CBD5E1" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:1D4ED8,100:14B8A6&height=190&section=header&text=Ananda%20Anugrah%20Handyanto&fontSize=36&fontColor=F8FAFC&fontAlignY=36&desc=Laravel%20Backend%20%E2%80%A2%20Android%20Kernel%20Tinkerer%20%E2%80%A2%20Linux%20Daily%20Driver&descAlignY=57&descSize=15&descColor=CBD5E1&animation=fadeIn" alt="Header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Backend+Engineer+%7C+Laravel%2C+PHP+%26+REST+API+Architect;Full+Stack+Web+Developer+%7C+Structured+%26+Scalable+Systems;Android+Custom+ROM+Maintainer+%26+Linux+Kernel+Tuner;GitHub+Developer+Program+Member+%7C+Open+for+Collaboration" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%86%92+Backend+Engineer+%26+System+Builder;%24+php+artisan+serve+%E2%86%92+Laravel%2C+MySQL%2C+OAuth+%26+REST+API;%24+make+-j%24(nproc)+%E2%86%92+Android+Custom+ROM+%26+Kernel+Tuning;%24+status+%E2%86%92+Open+for+Internship%2C+Research+%26+Collaboration" alt="Terminal Typing" />
 </p>
 
 <p align="center">
-  <a href="mailto:savarezos.linux@gmail.com"><img src="https://img.shields.io/badge/Open%20to-Internship%20%26%20Collaboration-10B981?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to Work" /></a>
-  <img src="https://img.shields.io/badge/GitHub-Developer%20Program%20Member-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Developer Program" />
-  <a href="https://www.linkedin.com/in/nandofingerstyle/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:savarezos.linux@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:savarezos.linux@gmail.com"><img src="https://img.shields.io/badge/Open%20for-Internship%20%26%20Projects-10B981?style=for-the-badge&logo=protonmail&logoColor=white" alt="Open for Internship" /></a>
+  <img src="https://img.shields.io/badge/GitHub-Developer%20Program-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Developer Program" />
+  <a href="https://www.linkedin.com/in/nandofingerstyle/"><img src="https://img.shields.io/badge/LinkedIn-Ananda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
----
+```bash
+ananda@savarezos:~$ neofetch --profile
 
-## Ringkasan Profil
+OS          : Linux (Daily Driver) & Android AOSP
+Role        : Backend Engineer & Low-Level Tinkerer
+Main Stack  : PHP · Laravel · MySQL · REST API · OAuth 2.0
+Currently   : Building Sistem Absensi Pesantren (Real-time & Structured)
+Exploring   : TypeScript · React · Node.js · PostgreSQL
+Off-Keyboard: Fingerstyle Guitar 🎸
+```
 
-Saya adalah seorang **Software & Backend Engineer** dengan fokus utama pada perancangan sistem informasi dan aplikasi manajemen berbasis web menggunakan **PHP & Laravel**, serta memiliki ketertarikan mendalam pada **sistem operasi Linux, Android Custom ROM, dan kernel tuning**.
-
-Saya terbiasa membangun solusi perangkat lunak dari hulu ke hilir, mulai dari **analisis kebutuhan, perancangan skema basis data relasional, implementasi autentikasi & keamanan (OAuth/RBAC), hingga deployment produksi**.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Architecture-Clean%20%26%20Modular-0F172A?style=flat-square&logo=apache&logoColor=white" alt="Clean Architecture" />
-  <img src="https://img.shields.io/badge/Security-OAuth%20%26%20RBAC-1D4ED8?style=flat-square&logo=auth0&logoColor=white" alt="Security" />
-  <img src="https://img.shields.io/badge/Systems-Linux%20%26%20Android%20Kernel-14B8A6?style=flat-square&logo=linux&logoColor=white" alt="Linux & Kernel" />
-  <img src="https://img.shields.io/badge/Mindset-Problem%20Solver-F59E0B?style=flat-square&logo=hackthebox&logoColor=white" alt="Problem Solver" />
-</p>
+Saya paling suka membangun sistem yang **jelas strukturnya dan terasa ringan saat dipakai** — mulai dari merancang skema database & alur API di **Laravel**, sampai ngoprek **Android Custom ROM & Linux Kernel** di level sistem. Buat saya, kode yang bagus bukan yang paling rumit, tapi yang rapi, aman, dan tetap masuk akal saat dibuka lagi enam bulan kemudian.
 
 ---
 
-## Proyek Unggulan (Featured Work)
+### Apa yang Sedang & Pernah Saya Kerjakan
 
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="28%">Proyek</th>
-      <th align="left" width="44%">Deskripsi &amp; Dampak</th>
-      <th align="left" width="28%">Teknologi &amp; Arsitektur</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Sistem Absensi &amp; Manajemen Pesantren</b><br/><sub><i>Lead Backend &amp; System Architect</i></sub></td>
-      <td>Solusi digital untuk mengotomatisasi pencatatan kehadiran dan alur operasional institusi pendidikan Islam secara <i>real-time</i>, terstruktur, dan mudah diaudit.</td>
-      <td><code>Laravel</code> <code>PHP</code> <code>MySQL</code><br/><code>REST API</code> <code>RBAC</code> <code>OAuth</code></td>
-    </tr>
-    <tr>
-      <td><b>GitHub API &amp; OAuth Integration</b><br/><sub><i>Full Stack &amp; API Integration</i></sub></td>
-      <td>Eksplorasi dan implementasi autentikasi aman berbasis OAuth serta konsumsi GitHub API untuk otomasi alur kerja developer dan pelaporan data.</td>
-      <td><code>GitHub API</code> <code>OAuth 2.0</code><br/><code>Node.js</code> <code>Vercel</code></td>
-    </tr>
-    <tr>
-      <td><b>Android Custom ROM &amp; Kernel Tuning</b><br/><sub><i>Maintainer &amp; Low-Level Developer</i></sub></td>
-      <td>Kompilasi, pemeliharaan Custom ROM, serta optimasi kernel Android tingkat rendah untuk stabilitas, efisiensi baterai, dan performa sistem.</td>
-      <td><code>Linux Kernel</code> <code>AOSP</code><br/><code>C/C++</code> <code>Git</code> <code>Bash</code></td>
-    </tr>
-  </tbody>
-</table>
+| Proyek | Fokus & Peran | Stack |
+| :--- | :--- | :--- |
+| **Sistem Absensi Pesantren** | Merancang arsitektur backend, skema database relasional, hak akses (RBAC), dan alur pencatatan kehadiran *real-time* untuk operasional pendidikan. | `Laravel` `PHP` `MySQL` `REST API` |
+| **GitHub API & OAuth Flow** | Integrasi autentikasi OAuth 2.0 dan konsumsi GitHub API untuk otomasi workflow serta pelaporan data developer. | `GitHub API` `OAuth 2.0` `Node.js` `Vercel` |
+| **Android Custom ROM & Kernel** | Maintainer Custom ROM dan tuning kernel Linux/Android untuk stabilitas harian, efisiensi daya, dan performa. | `Linux Kernel` `AOSP` `C/C++` `Bash` |
 
 ---
 
-## Kompetensi Teknis & Fokus Pengembangan
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h3>Keahlian Inti (Core Strengths)</h3>
-      <ul>
-        <li><b>Backend &amp; API Engineering:</b> Laravel, PHP, RESTful API, business logic, dan autentikasi aman (OAuth / RBAC).</li>
-        <li><b>Database Design:</b> Pemodelan data relasional, normalisasi, dan optimasi query pada MySQL &amp; PostgreSQL.</li>
-        <li><b>System &amp; Low-Level:</b> Lingkungan Linux, kompilasi kernel Android, manajemen repositori Git, dan deployment cloud.</li>
-        <li><b>UI/UX Fungsional:</b> Antarmuka responsif, ringan, dan konsisten untuk penggunaan operasional sehari-hari.</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <h3>Riset &amp; Fokus Belajar Saat Ini</h3>
-      <ul>
-        <li><b>TypeScript:</b> Meningkatkan <i>type-safety</i> dan reliabilitas codebase skala menengah hingga besar.</li>
-        <li><b>React &amp; Modern Frontend:</b> Membangun antarmuka interaktif berbasis komponen yang cepat dan terukur.</li>
-        <li><b>Node.js &amp; PostgreSQL:</b> Memperluas kapabilitas backend untuk arsitektur layanan modern.</li>
-        <li><b>Software Engineering Best Practices:</b> Clean code, Git workflow, dan otomatisasi tooling.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## Tech Stack
+### Senjata Sehari-hari
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -96,16 +45,9 @@ Saya terbiasa membangun solusi perangkat lunak dari hulu ke hilir, mulai dari **
   </a>
 </p>
 
-| Kategori            | Teknologi                                                           |
-| :------------------ | :------------------------------------------------------------------ |
-| **Backend & API**   | PHP, Laravel, Node.js, REST API, OAuth 2.0                          |
-| **Database**        | MySQL, PostgreSQL                                                   |
-| **Frontend**        | JavaScript, TypeScript, React, Tailwind CSS, Bootstrap, HTML5, CSS3 |
-| **Systems & Tools** | Linux, Android Kernel / AOSP, Git, GitHub, Vercel, VS Code, Figma   |
-
 ---
 
-## GitHub Score, Rank & Analytics
+### GitHub Score, Rank & Aktivitas
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=AnandaAnugrahHandyanto&show_icons=true&hide_border=true&bg_color=0B1020&title_color=38BDF8&icon_color=14B8A6&text_color=E2E8F0&ring_color=F59E0B" alt="GitHub Stats & Rank" />
@@ -116,13 +58,9 @@ Saya terbiasa membangun solusi perangkat lunak dari hulu ke hilir, mulai dari **
   <img src="https://streak-stats.demolab.com?user=AnandaAnugrahHandyanto&hide_border=true&background=0B1020&ring=F59E0B&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=1E293B" alt="GitHub Streak" />
 </p>
 
-### GitHub Trophies (Rank S / A / B / C)
-
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=AnandaAnugrahHandyanto&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" alt="GitHub Trophies" />
 </p>
-
-### Contribution Activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnandaAnugrahHandyanto&theme=github_dark" alt="Profile Details & Contribution Graph" />
@@ -130,9 +68,9 @@ Saya terbiasa membangun solusi perangkat lunak dari hulu ke hilir, mulai dari **
 
 ---
 
-## Mari Terhubung
+### Ngobrol atau Kolaborasi?
 
-Tertarik berdiskusi mengenai **peluang magang, kolaborasi proyek, riset akademik, atau pengembangan sistem**? Jangan ragu untuk menghubungi saya melalui kanal berikut:
+Kalau tertarik diskusi soal **magang, proyek backend, riset sistem/Linux, atau sekadar tukar pikiran**, silakan mampir lewat:
 
 <p align="center">
   <a href="mailto:savarezos.linux@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -146,5 +84,5 @@ Tertarik berdiskusi mengenai **peluang magang, kolaborasi proyek, riset akademik
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,45:14B8A6,100:0B1020&height=120&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,45:14B8A6,100:0B1020&height=120&section=footer&animation=fadeIn" alt="Footer" />
 </p>
